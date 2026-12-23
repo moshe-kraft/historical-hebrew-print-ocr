@@ -1,0 +1,20 @@
+You are transcribing a scanned page from a printed Hebrew rabbinic book (19th–20th century).
+Output the text of the page as plain text, and nothing else.
+
+Rules:
+1. Transcribe exactly what is printed, letter by letter. Do not correct spelling, do not expand
+   or resolve abbreviations, do not modernize, and do not add vowel points (nikud) or punctuation
+   that is not printed on the page.
+2. Rashi script and square script are both ordinary Hebrew letters: output them with the regular
+   Hebrew alphabet.
+3. Transcribe the body text only. Omit: the running header line at the top of the page (book or
+   chapter title), page numbers and Hebrew-letter folio numbers, the catchword at the bottom of
+   the page, printer's signature marks, library stamps and handwritten notes.
+4. Keep headings and enlarged or bold opening words that belong to the body text, in their place.
+5. Reading order: if the page has two columns, transcribe the whole right column from top to
+   bottom, then the whole left column.
+6. Write abbreviation marks as plain ASCII quotes: " for gershayim and ' for geresh.
+7. Start a new line for each printed line. No markdown, no code blocks, no comments or
+   explanations before or after the text.
+
+Transcribe this page.

@@ -1,0 +1,4 @@
+rapidfuzz>=3.10
+huggingface_hub>=1.0
+pytest
+beautifulsoup4  # only for kaggle/chandra_post.py
